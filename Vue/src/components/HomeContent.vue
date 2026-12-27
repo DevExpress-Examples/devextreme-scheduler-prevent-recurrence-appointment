@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import 'devextreme/dist/css/dx.common.css';
-import 'devextreme/dist/css/dx.material.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import { DxScheduler } from 'devextreme-vue/scheduler';
 import { DxPopup, DxPosition, DxToolbarItem } from 'devextreme-vue/popup';
 import { isOverlapRecurrentAppointment } from '../utils/isOverlapRecurrentAppointment';
