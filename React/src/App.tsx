@@ -8,7 +8,7 @@ import { isOverlapRecurrentAppointment } from './utils/isOverlapRecurrentAppoint
 import { defaultData } from './data';
 import type { Appointment } from './interfaces';
 import 'devextreme/dist/css/dx.common.css';
-import 'devextreme/dist/css/dx.material.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import './App.css';
 
 function App(): JSX.Element {
