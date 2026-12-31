@@ -10,7 +10,6 @@ function isOverlapUsualRecurrentAppointment(
   const newStartTime = newAppointment.startDate.getTime();
   const newEndTime = newAppointment.endDate.getTime();
 
-  // eslint-disable-next-line no-restricted-syntax
   for (const recurrentStartDate of recurrentStartDatesInView) {
     const recurrentStartTime = recurrentStartDate.getTime();
     const recurrentEndTime = recurrentStartTime + recurrentDuration;

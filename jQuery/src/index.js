@@ -28,7 +28,6 @@ $(() => {
     newAppointment,
     popupInstance,
   ) => {
-    // eslint-disable-next-line no-restricted-syntax
     for (const recurrentAppointment of recurrentAppointments) {
       const isOverlap = isOverlapRecurrentAppointment(
         event,
